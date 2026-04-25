@@ -8,4 +8,5 @@ use CodeIgniter\Router\RouteCollection;
 
 $routes->get('/', 'Home::index');
 
-$routes->get('/Login', 'AuthController::Login');   
+$routes->get('login', 'AuthController::login');
+
